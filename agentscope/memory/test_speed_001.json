@@ -1,0 +1,32 @@
+{
+  "_compressed_summary": "",
+  "content": [
+    [
+      {
+        "id": "L5Xk5nMK4vh2FV3xNNNPzs",
+        "name": "test_speed_001",
+        "role": "user",
+        "content": "Xin chào\n\n[HỆ THỐNG GHI CHÚ ẨN: Khách mới, chưa có hồ sơ. Nếu có thể, AI hãy khéo léo hỏi thăm xem họ xài Điện Thoại / Máy Tính hệ điều hành gì và dùng công cụ `cap_nhat_thong_tin_nhan_vien` để lưu lại nhé.]",
+        "metadata": {},
+        "timestamp": "2026-03-31 14:57:09.503"
+      },
+      []
+    ],
+    [
+      {
+        "id": "4QY8buw4RqJ62dTE4eJNGu",
+        "name": "Assistant_test_speed_001",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "Chào anh/chị! Em là Gấu - trợ lý AI của anh Thanh CEO. Em rất vui được hỗ trợ anh/chị hôm nay! \n\nEm có thể giúp anh/chị:\n- Giải đáp các thắc mắc về nội quy, chế độ công ty\n- Tìm và gửi tài liệu, văn bản\n- Hướng dẫn công việc\n- Và nhiều việc khác liên quan đến công ty\n\nAnh/chị có vấn đề gì cần em hỗ trợ không ạ? \n\nVà tiện thể, để em có thể hỗ trợ anh/chị tốt hơn, anh/chị cho em biết tên và đang sử dụng điện thoại hệ điều hành gì (iPhone hay Android) và máy tính gì (Windows hay Mac) được không ạ? 😊"
+          }
+        ],
+        "metadata": {},
+        "timestamp": "2026-03-31 14:57:15.893"
+      },
+      []
+    ]
+  ]
+}

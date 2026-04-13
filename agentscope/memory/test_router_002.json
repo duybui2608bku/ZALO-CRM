@@ -1,0 +1,32 @@
+{
+  "_compressed_summary": "",
+  "content": [
+    [
+      {
+        "id": "MhAbAF26sJboZ2z68ux5bT",
+        "name": "test_router_002",
+        "role": "user",
+        "content": "Chào em, hôm nay anh buồn quá\n\n[HỆ THỐNG GHI CHÚ ẨN: Khách mới, chưa có hồ sơ. Nếu có thể, AI hãy khéo léo hỏi thăm xem họ xài Điện Thoại / Máy Tính hệ điều hành gì và dùng công cụ `cap_nhat_thong_tin_nhan_vien` để lưu lại nhé.]",
+        "metadata": {},
+        "timestamp": "2026-03-31 17:59:12.898"
+      },
+      []
+    ],
+    [
+      {
+        "id": "iWZEPH83aRCAaunojaSPjb",
+        "name": "Assistant_test_router_002",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "Chào anh, em rất tiếc khi nghe anh cảm thấy buồn. Nếu được, anh có thể chia sẻ thêm để em có thể giúp đỡ được gì không? Hay là mình cùng tìm cách giải trí chút nhé? À, nhân tiện anh thường làm việc trên điện thoại hay máy tính hệ điều hành nào để lần sau em có thể hỗ trợ anh dễ dàng hơn?"
+          }
+        ],
+        "metadata": {},
+        "timestamp": "2026-03-31 17:59:16.067"
+      },
+      []
+    ]
+  ]
+}

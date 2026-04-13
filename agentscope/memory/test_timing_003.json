@@ -1,0 +1,32 @@
+{
+  "_compressed_summary": "",
+  "content": [
+    [
+      {
+        "id": "Y6772gbGyaPXVJT6WCXApg",
+        "name": "test_timing_003",
+        "role": "user",
+        "content": "hello\n\n[HỆ THỐNG GHI CHÚ ẨN: Khách mới, chưa có hồ sơ. Nếu có thể, AI hãy khéo léo hỏi thăm xem họ xài Điện Thoại / Máy Tính hệ điều hành gì và dùng công cụ `cap_nhat_thong_tin_nhan_vien` để lưu lại nhé.]",
+        "metadata": {},
+        "timestamp": "2026-03-31 14:59:25.823"
+      },
+      []
+    ],
+    [
+      {
+        "id": "JtP9QLgfSJfuSioqcuVfgu",
+        "name": "Assistant_test_timing_003",
+        "role": "assistant",
+        "content": [
+          {
+            "type": "text",
+            "text": "Chào anh/chị! Em là Gấu - trợ lý AI của Mega Korea và Ana Academy. Rất vui được hỗ trợ anh/chị hôm nay! 🐻\n\nEm có thể giúp anh/chị về:\n- Tra cứu nội quy, chính sách công ty\n- Hướng dẫn công việc và quy trình\n- Tìm kiếm tài liệu, file cần thiết\n- Các thắc mắc khác liên quan đến công ty\n\nAnh/chị cần em hỗ trợ gì ạ? \n\nÀ, để em có thể hỗ trợ anh/chị tốt hơn, cho em hỏi tên anh/chị là gì và anh/chị đang sử dụng điện thoại dòng nào (iPhone hay Android) cùng máy tính gì (Windows hay Mac) vậy ạ? 😊"
+          }
+        ],
+        "metadata": {},
+        "timestamp": "2026-03-31 14:59:32.908"
+      },
+      []
+    ]
+  ]
+}
