@@ -19,7 +19,10 @@ export async function getDb(): Promise<SqliteDatabase> {
   if (dbInstance) return dbInstance;
   
   try {
-    const dbPath = path.join(process.cwd(), 'chat_database.sqlite');
+    // Vercel only allows writing to /tmp folder. Data here is ephemeral and will be lost!
+    const isVercel = process.env.VERCEL === '1';
+    const dbPath = path.join(isVercel ? '/tmp' : process.cwd(), 'chat_database.sqlite');
+    
     dbInstance = await open({
       filename: dbPath,
       driver: sqlite3.Database
